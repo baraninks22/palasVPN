@@ -1,0 +1,1 @@
+Palas VPN project source code is provided as a GPL-3.0-or-later compatible project because it incorporates the sing_box Flutter plugin and sing-box core, which are GPL-3.0-or-later. Review the upstream licenses and include the complete corresponding source code and required notices when distributing builds. This notice is not a substitute for the full GPL license text.
